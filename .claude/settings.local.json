@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(node src/index.js)",
+      "Bash(curl -s -X POST http://localhost:3000/api/shorten -H 'Content-Type: application/json' -d '{\"longUrl\": \"https://www.example.com/some/very/long/path?query=value&foo=bar#section\"}')",
+      "Bash(curl -s -X POST http://localhost:3000/api/shorten -H 'Content-Type: application/json' -d '{\"longUrl\": \"https://google.com/search?q=hello+world\"}')",
+      "Bash(curl -s \"http://localhost:3000/api/lookup?longUrl=https://www.example.com/some/very/long/path?query=value%26foo=bar%23section\")",
+      "Bash(curl -s -o /dev/null -w \"HTTP Status: %{http_code}\\\\nRedirect: %{redirect_url}\" http://localhost:3000/b)"
+    ]
+  }
+}
